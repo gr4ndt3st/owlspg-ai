@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       allow: ["/"],
     },
-    sitemap: "https://systemprompt.pro/sitemap.xml",
+    sitemap: "https://aispg.owlmate.my.id/sitemap.xml",
   };
 }
