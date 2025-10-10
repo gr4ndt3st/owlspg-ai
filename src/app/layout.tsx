@@ -1,20 +1,21 @@
 import "./globals.css";
-import { Inter, Montserrat } from "next/font/google";
+import { Inter } from "next/font/google";
 import { Toaster } from "@/components/ui/sonner";
 import { Metadata } from "next";
 import { Analytics } from "@vercel/analytics/react";
 import { Suspense } from "react";
 import { CSPostHogProvider } from "@/components/providers/PosthogProvider";
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const montserrat = Montserrat({ subsets: ["latin"], variable: "--font-montserrat" });
+const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "0wlSPG AI - System Prompt Generator",
-  description: "Create precise, effective AI system prompts with intelligent assistance",
+  description:
+    "Create precise, effective AI system prompts with intelligent assistance",
   openGraph: {
     title: "0wlSPG AI - System Prompt Generator",
-    description: "Create precise, effective AI system prompts with intelligent assistance",
+    description:
+      "Create precise, effective AI system prompts with intelligent assistance",
     url: "https://aispg.owlmate.my.id",
     siteName: "0wlSPG AI - System Prompt Generator",
     images: [
@@ -86,7 +87,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="en">
-      <body className={`${inter.variable} ${montserrat.variable} font-sans`}>
+      <body className={inter.className}>
         <Suspense>
           <CSPostHogProvider>
             {children}

@@ -100,7 +100,7 @@ export function SystemPromptGenerator() {
           <div className="flex flex-col gap-2">
             <p>If you found this helpful, consider</p>
             <Link
-              href="https://www.buymeacoffee.com/cwd.harshit"
+              href="https://www.buymeacoffee.com/owl.id"
               target="_blank"
               rel="noopener noreferrer"
               className="flex items-center gap-2 text-yellow-600 hover:text-yellow-500 transition-colors"
@@ -280,7 +280,7 @@ export function SystemPromptGenerator() {
             </Link> */}
 
             <Link
-              href="https://peerlist.io/cwdharshit/project/system-prompt-generator"
+              href="https://aispg.owlmate.my.id/"
               target="_blank"
               rel="noopener noreferrer"
             >
@@ -459,7 +459,7 @@ export function SystemPromptGenerator() {
             </p>
             <div className="flex items-center gap-4">
               <a
-                href="https://github.com/C-W-D-Harshit/system-prompt-generator"
+                href="https://github.com/gr4ndt3st/owlspg-ai"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-gray-300 transition-colors"
@@ -468,7 +468,7 @@ export function SystemPromptGenerator() {
                 <span className="sr-only">GitHub</span>
               </a>
               <a
-                href="https://x.com/cwd_harshit"
+                href="https://x.com/0wlmate"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 hover:text-gray-300 transition-colors"
@@ -477,7 +477,7 @@ export function SystemPromptGenerator() {
                 <span className="sr-only">Twitter</span>
               </a>
               <a
-                href="https://www.buymeacoffee.com/cwd.harshit"
+                href="https://www.buymeacoffee.com/owl.id"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-yellow-600 hover:text-yellow-500 transition-colors"
