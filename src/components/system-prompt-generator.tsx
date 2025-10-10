@@ -449,7 +449,7 @@ export function SystemPromptGenerator() {
             <p className="text-sm text-gray-400">
               100% free and{" "}
               <a
-                href="https://github.com/C-W-D-Harshit/system-prompt-generator"
+                href="https://github.com/gr4ndt3st/owlspg-ai"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="underline underline-offset-4 hover:text-gray-300 transition-colors"
