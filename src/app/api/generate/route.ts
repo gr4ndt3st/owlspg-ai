@@ -64,7 +64,7 @@ export async function POST(req: Request): Promise<Response> {
 
     // Generate base system prompt
     const baseResult = await generateText({
-      model: openai("gpt-5"),
+      model: openai("gpt-4o-mini"),
       prompt: `Create a system prompt for: ${prompt}
 
 Start directly with:
@@ -88,7 +88,7 @@ Important: Do not add any title/header at the start or any concluding/summary te
 
     // Stream the enhanced result
     const result = streamText({
-      model: openai("gpt-5"),
+      model: openai("gpt-4o-mini"),
       prompt: `Enhance this system prompt to be more comprehensive and effective, while maintaining its exact structure:
 
 ${baseResult.text}
